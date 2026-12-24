@@ -1,4 +1,4 @@
-package dasturlash.uz;
+package dasturlash.uz.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
@@ -16,6 +16,5 @@ public class StudentEntity {
     private String name;
     @Column
     private String surname;
-
 
 }
